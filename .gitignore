@@ -1,0 +1,78 @@
+## [Visual Studio Gitignore]
+## https://github.com/github/gitignore/blob/master/VisualStudio.gitignore
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio 2015/2017/2019/2022 cache/options directory
+.vs/
+# Uncomment if you use a glide to generate the .vs directory
+# .vs/
+
+# MSTest test Results
+[Tt]est[Rr]esults/
+[Bb]uild[Ll]og.*
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# User-specific files (MonoDevelop/Xamarin Studio)
+*.userprefs
+
+# Mono auto-generated files
+mono_crash.*
+
+# Windows image cache files
+Thumbs.db
+ehthumbs.db
+
+# Folder config file
+Desktop.ini
+
+# Recycled Binary Files
+*.exe
+*.dll
+*.pdb
+*.lib
+*.iso
+
+# Linker files
+*.lkos
+*.exp
+*.map
+*.pdb
+
+# Core dump files
+core
+
+# VS Code files
+.vscode/
+
+# NuGet Packages
+*.nupkg
+# The packages folder can be ignored because of Package Restore
+**/packages/*
+# except build/, which is used as an MSBuild target.
+!**/packages/build/
+# Uncomment if using NuGet 4+ to allow restoring packages into a custom folder
+# !**/packages/
+
+# Project-specific ignores
+VerifyExcelHighlight.cs
+/tmp/
